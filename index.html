@@ -2,12 +2,246 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>North Pine</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>North Pine — Apps & Games</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f7f8f5;
+    color: #19382d;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 760px;
+    margin: auto;
+    padding: 56px 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+.logo {
+    width: 42px;
+    height: 42px;
+    background: #19382d;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: white;
+}
+
+.hero {
+    padding: 80px 0 64px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 7vw, 56px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    font-weight: 700;
+}
+
+.hero p {
+    color: #78817a;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 440px;
+    margin-top: 20px;
+}
+
+.section-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #78817a;
+    margin-bottom: 18px;
+}
+
+.app-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #ffffff;
+    padding: 22px;
+    border: 1px solid #e2e6df;
+    border-radius: 18px;
+    margin-bottom: 12px;
+    transition: 0.2s ease;
+}
+
+.app-card:hover {
+    border-color: #aabdb0;
+    transform: translateY(-2px);
+}
+
+.app-icon {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    font-size: 32px;
+}
+
+.egg {
+    background: #fff0c9;
+}
+
+.minimal {
+    background: #e5ebe5;
+}
+
+.app-info {
+    flex: 1;
+}
+
+.app-info h2 {
+    font-size: 18px;
+    font-weight: 650;
+    margin-bottom: 5px;
+}
+
+.app-info p {
+    font-size: 14px;
+    color: #78817a;
+    margin-bottom: 10px;
+}
+
+a {
+    color: #39715d;
+    text-decoration: none;
+}
+
+.policy-link {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    border-top: 1px solid #dfe4dd;
+    margin-top: 56px;
+    padding-top: 24px;
+    font-size: 13px;
+    color: #78817a;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 32px 20px;
+    }
+
+    .hero {
+        padding: 56px 0 40px;
+    }
+
+    .app-card {
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .app-icon {
+        width: 52px;
+        height: 52px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>North Pine</h1>
-    <p>Apps & Games</p>
+
+<main class="container">
+
+    <header class="brand">
+        <div class="logo">
+            <svg width="24" height="26" viewBox="0 0 24 26"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round"
+                 stroke-linejoin="round">
+                <path d="M12 2L5 11H9L3 20H21L15 11H19L12 2Z"/>
+                <path d="M12 20V25"/>
+            </svg>
+        </div>
+        northpine.
+    </header>
+
+    <section class="hero">
+        <h1>Simply crafted.<br>
+            Thoughtfully designed.</h1>
+        <p>Independent apps and games built
+           for everyday enjoyment.</p>
+    </section>
+
+    <section>
+        <div class="section-label">OUR APPS</div>
+
+        <article class="app-card">
+            <div class="app-icon egg">🥚</div>
+            <div class="app-info">
+                <h2>Up Up EGG!</h2>
+                <p>Casual arcade game</p>
+                <a class="policy-link"
+                   href="/upup-egg-privacy/">
+                    Privacy Policy ↗
+                </a>
+            </div>
+        </article>
+
+        <article class="app-card">
+            <div class="app-icon minimal">
+                <svg width="30" height="30"
+                     viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor"
+                     stroke-width="1.6">
+                    <rect x="3" y="3" width="7" height="7" rx="2"/>
+                    <rect x="14" y="3" width="7" height="7" rx="2"/>
+                    <rect x="3" y="14" width="7" height="7" rx="2"/>
+                    <rect x="14" y="14" width="7" height="7" rx="2"/>
+                </svg>
+            </div>
+            <div class="app-info">
+                <h2>Minimal Icon Pack</h2>
+                <p>Android personalization</p>
+                <a class="policy-link"
+                   href="/minimalicon-privacy/">
+                    Privacy Policy ↗
+                </a>
+            </div>
+        </article>
+    </section>
+
+    <footer>
+        <span>© 2026 North Pine</span>
+        <a href="mailto:thenorthpine.app@gmail.com">
+            Contact us ↗
+        </a>
+    </footer>
+
+</main>
+
 </body>
 </html>
