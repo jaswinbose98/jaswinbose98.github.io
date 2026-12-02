@@ -1,7 +1,6 @@
-
 ---
 layout: page
-title: Privacy Policy - Up Up EGG!
+title: upup-egg-privacy
 permalink: /upup-egg-privacy/
 ---
 
