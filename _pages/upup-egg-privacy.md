@@ -4,136 +4,187 @@ title: upup-egg-privacy
 permalink: /upup-egg-privacy/
 ---
 
-# Privacy Policy – Up Up EGG!
+# Privacy Policy – Up, Up, Egg!
 
-**Effective Date:** December 2, 2026  
-**Developer:** North Pine  
-**Application:** Up Up EGG!
+**Last updated: December 8, 2026**
 
-## 1. Introduction
+Up, Up, Egg! – Egg Toss Game is developed and maintained by The North Pine. This Privacy Policy explains how the application collects, accesses, uses, stores and shares information when you use the game and its associated services.
 
-Welcome to Up Up EGG!, developed and published by North Pine.
+## 1. Information We Collect
 
-Your privacy is important to us. Up Up EGG! is designed to provide a simple gaming experience without operating its own backend server or maintaining a developer-controlled database of player information.
+Up, Up, Egg! is designed to support offline gameplay. However, certain features, including advertising, Google Play Games authentication and online leaderboards, require an internet connection and may involve the collection and processing of user information.
 
-This Privacy Policy explains how information is handled when you play Up Up EGG!, including when you use Google Play Games Services.
+Information processed by the application or its integrated services may include:
 
-By using the application, you acknowledge the practices described in this Privacy Policy.
+- Google Play Games player ID.
+- Google Play Games display name and profile information.
+- Game scores and leaderboard activity.
+- Device information and operating system information.
+- Advertising identifiers.
+- App interactions and diagnostic information.
+- IP address and network-related information.
 
-## 2. Information We Collect
+## 2. Google Play Games Services
 
-North Pine does not directly collect or store players' personal information on its own servers.
+The application integrates Google Play Games Services to provide player authentication and online leaderboard functionality.
 
-However, the game integrates Google Play Games Services, which may process certain information to provide gaming features.
+When you sign in using Google Play Games, the application may access your Google Play Games player ID, display name and available gaming profile information.
 
-Depending on the features you use, this may include:
+This information is used to:
 
-- Google Play Games player identity and public gamer profile information.
-- Player scores and leaderboard rankings.
-- Game progress and saved game data.
-- Information required to authenticate your Google Play Games account.
-- Technical, diagnostic and service information processed by Google Play Games Services.
+- Authenticate your gaming profile.
+- Identify your player account.
+- Submit and retrieve leaderboard scores.
+- Synchronize locally saved high scores with online leaderboards.
+- Display leaderboard rankings and player information.
 
-This information is handled by Google according to its own privacy policies and service terms.
+Google Play Games data is used for gaming-related functionality and is not used by the developer for advertising, marketing or unrelated profiling.
 
-## 3. Google Play Games Services
+Your leaderboard scores and associated gaming profile information may be visible to other players according to Google Play Games settings.
 
-Up Up EGG! uses Google Play Games Services to provide optional gaming features, including:
+Google processes authentication and leaderboard information in accordance with its own privacy policies.
 
-- Google Play Games sign-in.
-- Online leaderboards.
-- Saving and synchronizing game progress across supported devices, where cloud saving is enabled.
+Learn more:
 
-When you use these features, Google may process your gamer identity, scores, game progress and other information necessary to provide the services.
+- Google Privacy Policy: https://policies.google.com/privacy
+- Google Play Games: https://support.google.com/googleplay/
 
-Google Play Games Services operates independently of North Pine. We do not operate the servers that provide these services.
+## 3. Google User Data Usage
 
-For more information about Google's data practices, please visit:
+The application accesses Google user data only as necessary to provide its integrated Google Play Games features.
 
-**Google Privacy Policy:**  
+Google user data is not sold by the developer or transferred to unrelated third parties for advertising purposes.
+
+The application does not request access to your Gmail messages, Google Drive files, contacts, photos or other unrelated Google account information.
+
+The application's use of information received from Google APIs will adhere to the Google API Services User Data Policy, including applicable Limited Use requirements.
+
+Google API Services User Data Policy:
+
+https://developers.google.com/terms/api-services-user-data-policy
+
+## 4. Local Data Storage and Offline Gameplay
+
+The application may store gameplay-related information locally on your device, including:
+
+- Personal high scores.
+- Gameplay progress.
+- Game settings and preferences.
+- Other information necessary to support gameplay.
+
+Locally stored information allows the game to function without an active internet connection.
+
+When an internet connection is available and Google Play Games authentication is successful, eligible scores may be submitted to Google Play Games leaderboards.
+
+## 5. Advertising and Google AdMob
+
+The application uses Google AdMob, a third-party advertising service provided by Google, to display advertisements.
+
+Google AdMob may collect and process information such as:
+
+- Google Advertising ID.
+- Device identifiers.
+- IP address.
+- Device and operating system information.
+- Advertising interactions.
+- App interaction and diagnostic information.
+
+This information may be used for:
+
+- Delivering advertisements.
+- Personalized or non-personalized advertising, where applicable.
+- Measuring advertising performance.
+- Advertising analytics.
+- Fraud prevention and security.
+- Improving advertising services.
+
+Advertising data is processed by Google according to its privacy policies and applicable user consent requirements.
+
+Users can manage their advertising preferences through their Android device settings and available in-app privacy controls.
+
+Learn more about how Google uses information from applications that use its services:
+
+https://policies.google.com/technologies/partner-sites
+
+Google Privacy Policy:
+
 https://policies.google.com/privacy
 
-**Google Play Games:**  
-https://support.google.com/googleplay/answer/3129346
+## 6. Data Sharing and Third-Party Services
 
-## 4. Local Game Data
+The application uses third-party services to provide authentication, leaderboard functionality and advertising.
 
-Game information such as your current progress or personal best score may be stored locally on your device.
+These services include:
 
-Local data remains on your device unless you uninstall the application, clear its storage, or otherwise remove it through your device settings.
+- Google Play Services.
+- Google Play Games Services.
+- Google AdMob.
 
-If Google Play Games cloud saving is enabled and functioning, supported game progress may also be stored through Google's services.
+Information necessary to provide these features may be transmitted to and processed by Google.
 
-## 5. Data Sharing
+The developer does not independently sell personal information or Google Play Games profile information to third parties.
 
-North Pine does not sell players' personal information.
+Third-party services may process information according to their respective privacy policies and applicable legal requirements.
 
-We do not operate our own advertising or data-sharing servers.
+## 7. Data Security
 
-Information required for Google Play Games features is processed by Google to provide authentication, leaderboards and saved game functionality.
+We aim to protect user information by limiting access to data necessary for the application's functionality.
 
-Google may process information according to its own privacy policy and applicable terms.
+Authentication and online leaderboard services are provided through Google Play Games Services. Advertising services are provided through Google AdMob.
 
-## 6. Data Security
+However, no method of electronic storage or internet transmission can be guaranteed to be completely secure.
 
-We do not maintain a developer-operated database containing players' personal information.
+## 8. Data Retention
 
-Information transmitted through Google Play Games Services is subject to Google's security practices, including encryption in transit as described in Google's developer documentation.
+Locally stored gameplay information is retained on your device until it is deleted, the application's storage is cleared or the application is uninstalled, subject to applicable Android backup and restoration settings.
 
-However, no method of electronic transmission or storage can be guaranteed to be completely secure.
+Information submitted to Google Play Games Services, including leaderboard scores and player information, is retained according to Google's applicable data retention policies and your Google account settings.
 
-## 7. Data Retention and Deletion
+Advertising-related information is retained and managed by Google in accordance with its privacy policies.
 
-Game data stored locally can be removed by clearing the application's storage or uninstalling the game.
+## 9. Data Deletion and User Rights
 
-Information associated with Google Play Games, including game progress and profile data, is managed through Google's services and account settings.
+Users can manage or delete locally stored application data by navigating to their Android device settings:
 
-Players can manage or delete their Google Play Games profile and associated game data through the available Google Play Games profile and Google Account controls.
+Settings → Apps → Up, Up, Egg! → Storage → Clear storage.
 
-For additional information, visit:
+Users can also manage their Google Play Games data through their Google Play Games account settings.
 
-https://support.google.com/googleplay/answer/3129346
+Clearing local application data or uninstalling the application does not necessarily delete information previously submitted to Google Play Games or other Google services.
 
-North Pine does not maintain a separate server-side player database.
+Users may manage third-party application access through their Google Account:
 
-## 8. Children's Privacy
+https://myaccount.google.com/connections
 
-Up Up EGG! does not knowingly request personal information directly from children through a developer-operated account system.
+Users may also contact the developer to request access to or deletion of personal information held by the developer.
 
-Google Play Games features are subject to Google's applicable age requirements, account settings and parental controls.
+## 10. Children's Privacy
 
-If you are a parent or guardian with questions about privacy in the game, please contact us using the details below.
+The application does not independently request personal information such as a user's real name, email address, phone number or home address as part of normal gameplay.
 
-## 9. Third-Party Services
+Third-party services, including Google Play Games and Google AdMob, may process information in accordance with their applicable privacy policies, age-related restrictions and legal requirements.
 
-The application uses the following third-party service:
+If a parent or guardian believes that a child's personal information has been improperly collected, they may contact the developer using the contact information provided below.
 
-**Google Play Games Services**
+## 11. Changes to This Privacy Policy
 
-Purpose:
+We may update this Privacy Policy from time to time to reflect changes to the application, its features, third-party services or applicable legal requirements.
 
-- Player authentication.
-- Leaderboards and score submission.
-- Cloud game saving, where enabled.
+Any changes will be published on this page along with an updated revision date.
 
-**Google's privacy policy:**  
-https://policies.google.com/privacy
+## 12. Contact Us
 
-Third-party services operate under their own privacy policies and terms.
+If you have any questions about this Privacy Policy, Google user data usage or data deletion requests, please contact us.
 
-## 10. Changes to This Privacy Policy
+**Developer:** The North Pine
 
-We may update this Privacy Policy when the application, its features or applicable requirements change.
+**Application:** Up, Up, Egg! – Egg Toss Game
 
-Any updated policy will be published at the same privacy policy URL with a revised effective date.
+**Package name:** com.eggtoss.game
 
-## 11. Contact Information
-
-If you have questions or concerns regarding this Privacy Policy, please contact:
-
-**Developer:** North Pine  
-**Application:** Up Up EGG!  
 **Email:** thenorthpine.app@gmail.com
+
+**Website:** https://jaswinbose98.github.io/
 
 ---
 
